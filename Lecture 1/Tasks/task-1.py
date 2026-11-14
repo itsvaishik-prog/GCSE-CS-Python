@@ -13,3 +13,6 @@ print(f"Monitor Size: {monitor_size} inches")
 print(f"Operating System: {operating_system}")
 print(f"GPU: {gpu}")
 print(f"Storage Capacity: {storage_capacity}")
+
+
+x = int(input(""))
