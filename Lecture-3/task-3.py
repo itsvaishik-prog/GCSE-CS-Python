@@ -7,7 +7,7 @@ if score >= 80 and score <= 89:
     print("A")
 if score >= 70 and score <= 79:
     print("B+")
-if score >= 60 and score <= 59:
+if score >= 60 and score <= 69:
     print("B")
 if score >= 50 and score <= 59:
     print("C")
